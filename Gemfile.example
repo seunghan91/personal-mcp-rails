@@ -1,0 +1,20 @@
+# personal-mcp-rails — Rails 8 MCP 캐릭터 보일러플레이트
+# Repository: https://github.com/seunghan91/personal-mcp-rails
+# License: MIT
+
+source "https://rubygems.org"
+
+ruby "3.3.0"
+
+gem "rails", "~> 8.0"
+gem "pg"
+gem "puma"
+
+# MCP 서버 — Rack middleware로 Rails 앱을 그대로 MCP화
+gem "fast-mcp"
+
+# 옵션 (자기 환경에 맞게)
+# gem "devise"          # 인증
+# gem "jwt"             # API 토큰
+# gem "pgvector"        # 임베딩 검색 (개인 ontology 시 권장)
+# gem "redis"           # ActionCable HITL 채널
